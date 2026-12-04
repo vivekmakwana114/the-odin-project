@@ -273,15 +273,31 @@ My development environment is ready for The Odin Project curriculum.
 
 ## Folder and File Creation Commands 
 
-- mkdir foundations
-- mkdir full-stack-javascript
+- ```mkdir foundations```
+- ```mkdir full-stack-javascript```
 
-- touch README.md
-- nano README.md 
+- ```touch README.md```
+- ```nano README.md```
 
 - Save the file with - ctrl+o 
 - Press ENTER
 - Close the file with - ctrl+x
 - Direct write to file :
-	echo "# YOUR Text goes here" > foundation/README.md 
+	```echo "# YOUR Text goes here" > foundation/README.md``` 
  
+### Start The Linux 
+```powershell 
+wsl
+``` 
+
+### Start The Ubuntu
+```powerhshell 
+wsl -d Ubuntu
+``` 
+
+- Change the directory :
+```
+cd ~
+```
+
+
