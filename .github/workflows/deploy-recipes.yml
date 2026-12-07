@@ -1,3 +1,4 @@
+
 name: Deploy Odin Recipes
 
 on:
@@ -7,24 +8,20 @@ on:
     paths:
       - "foundations/HTML/odin-recipes/**"
       - ".github/workflows/deploy-recipes.yml"
+
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
+  build:
+    name: Prepare Recipes Website
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      pages: read
 
     steps:
       - name: Checkout repository
@@ -36,8 +33,25 @@ jobs:
       - name: Upload website files
         uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages
           path: foundations/HTML/odin-recipes
 
+  deploy:
+    name: Deploy Recipes Website
+    needs: build
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages
