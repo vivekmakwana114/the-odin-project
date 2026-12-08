@@ -1,0 +1,103 @@
+# Introdcution to CSS
+
+The CSS stands for Cascading Style Sheet. It' used to beautify with the HTML webpage strcutures.
+
+There are three ways to add the CSS to HTML:
+
+- External CSS
+- Internal CSS
+- Inline CSS
+
+1. External CSS :
+
+```powershell <head>
+<link rel="stylesheet" href="styles.css>
+</head>```
+
+- Keeps the HTML and CSS files seperated.
+- We need to only update the css in the once place. 
+
+2. Internal CSS :
+
+```powershell <style>
+p {color: red}
+</style>```
+
+- you place the css in the <style> tag.
+- the style tag will be place in the head tag. 
+
+3. Inline CSS :
+
+```powershell <body>
+<div style=""color:red; background-color:black;>inline css </div>
+</body>```
+
+- this is will come in the html itself.
+- increase the code length and makes it complex to understand.
+- we use the style attribute in this. 
+
+prefernces of the methods:  inline > internal > external 
+
+
+### Basic Syntax of the CSS:
+selector - div.bold-text {
+properlty - font-weight : 400; - value
+}
+
+- Selector : Selectors refer to the HTML elements to which CSS rules apply
+	1. Universal Selectors : The universal selector will select elements of every type (as in the whole document), hence the name “universal”, and the syntax for it is a simple asterisk. 
+	2. Type Selectors : A type selector (or element selector) will select all elements of the given element type, and the syntax is just the name of the element:
+	3. Class Selectors : Class selectors will select all elements with the given class, which is just an attribute you place on an HTML element. Note the syntax for class selectors: a period immediately followed by the case-sensitive value of the class attribute. 
+	4. ID Selectors : ID selectors are similar to class selectors. They select an element with the given ID, which is another attribute you place on an HTML element. The major difference between classes and IDs is that an element can only have one ID. It cannot be repeated on a single page and should not contain any whitespace. It can be used with the # at start in the css file.
+
+- In the Class and ID selector the name can't start with the number.
+
+	5. The Grouping Selectors : This is useful when the 2 groups of elements that share the some of their style declaration.
+
+	6. Chaining Selector : Chainging styles together to display uniquncess into html tag. except for chainging more than one type selector.
+	In general, you can’t chain more than one type selector since an element can’t be two different types at once. For example, chaining two type selectors like div and p would give us the selector divp, which wouldn’t work since the selector would try to find a literal <divp> element, which doesn’t exist.
+
+	7. Descendant Combinator : Written as single space between selectors.
+	A descendant combinator will only cause elements that match the last selector to be selected if they also have an ancestor (parent, grandparent, etc.) that matches the previous selector.
+	So something like .ancestor .child would select an element with the class child if it has an ancestor with the class ancestor. 
+
+### Properties to get started with
+
+- color, background-color,
+- For the actual value we use the keyword like : color: red.
+- They also accepts the HEX, RGB, HSL value.
+
+
+### Typography basics and text-align
+
+- font-family : can come as single or comma seperated value.
+- we use the double quotes for the family name"".
+- in generic name we dont need to use the double quote.
+
+- font-size : sets the size of the font.
+- font-size :22px
+
+- font-weight: affects the boldness of text.
+- font-weight : 500
+- supports a number between 1 to 1000
+- also support the word "bold".
+
+- text-align : will align text horizontally within in an element.
+- common keyword : text-align: center
+
+- width and height : sets the respective width and height.
+- used specific for the img element.
+- default are the actual size of the image.
+
+
+## The Cascade
+
+The cascade is what determines which rules actually get applied to our HTML. There are different factors that the cascade uses to determine this.
+- your CSS will always override what the browser set by default.
+
+Prefernces for the selectors : 
+ID > Class > Type selectors
+
+
+## Box Model in CSS
+

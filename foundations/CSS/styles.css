@@ -1,0 +1,99 @@
+/* Universal selector with the asterik */
+* {
+  color: purple;
+}
+
+/* type selector */
+div {
+  color: orange;
+}
+
+/* class selector with the period */
+.alert-text {
+  color: red;
+}
+
+/* Id selector with the hashtag */
+
+#title {
+  color: blue;
+  background-color: blanchedalmond;
+}
+
+/* the grouping selectors */
+/* This both class can have their individal style and for the same styel we have group them. */
+.read,
+.unread {
+  color: white;
+  background-color: black;
+}
+
+.read {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.unread {
+  font-size: larger;
+}
+
+/* Chaining selectors with class */
+.subsection.header {
+  color: red;
+}
+
+/* Chaining selectors with the id*/
+.subsection#preview {
+  color: blue;
+}
+
+/* descendnants selectors */
+.ancestor .contents {
+  color: brown;
+}
+
+.keyword .hex {
+  /* hex example: */
+  color: #1100ff;
+}
+
+.keyword .rgb {
+  /* rgb example: */
+  color: rgb(100, 0, 127);
+}
+
+.keyword .hsl {
+  /* hsl example: */
+  color: hsl(15, 82%, 56%);
+}
+
+/* rule 1 */
+.subsection {
+  color: blue;
+}
+
+/* rule 2 */
+.main .list {
+  color: red;
+}
+
+/* rule 1 */
+#subsection {
+  color: blue;
+}
+
+/* rule 2 */
+.main .list {
+  color: red;
+}
+
+/* rule 1 */
+#subsection {
+  background-color: yellow;
+  color: blue;
+}
+
+/* rule 2 */
+.main #subsection {
+  color: red;
+}
+
