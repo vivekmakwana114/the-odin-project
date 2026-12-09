@@ -97,3 +97,8 @@ div {
   color: red;
 }
 
+
+/* Box Model */
+* {
+  outline: 2px solid red;
+}

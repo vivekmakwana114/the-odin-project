@@ -101,3 +101,33 @@ ID > Class > Type selectors
 
 ## Box Model in CSS
 
+Every single thing on a webpage is a rectangular box. These boxes can have other boxes in them and can sit alongside one another.
+
+- padding: increases the space between the border of a box and the content of the box.
+- border : adds space between the margin and padding. (even if it's only a pixel or two).
+- margin : increase the space between the border of a box and the border of adjacnet boxes.
+
+- hierarchy : content -> padding -> border -> margin.
+
+## Block Line and Inline
+
+- We can modify the box models using the box-sizing property. 
+- CSS has 2 box types block and inline. it determine the element behaviour and interactions. the display property contrls how HTML elements appear on the web page. 
+
+- block :  stacked atop each other. each element starting on new line. 
+- inline : they appear in line with whatever elements they are placed beside. eg - <a> tag
+- inline-block : this behave like inline elements but with block style padding and margin. display-inline-block
+
+### Divs and Span :
+- div : a generic block level container. behave like a rectangular section with full width of parent and start on new line. used for group related elements.
+- components such as - cards, sections, sidebar, navigations
+
+- span : a generic inline level container. sits inside a line of text and only takes up as much as space as its content. 
+- used for the styling or scripting small pieces inside a line.
+
+
+### Introduction to Flexbox
+
+- Used for positioning elements.
+- Flexbox is way to arrange items into rows and columns. these items will flex (grow and shrink) based on the rules.
+- 
