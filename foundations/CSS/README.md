@@ -130,4 +130,50 @@ Every single thing on a webpage is a rectangular box. These boxes can have other
 
 - Used for positioning elements.
 - Flexbox is way to arrange items into rows and columns. these items will flex (grow and shrink) based on the rules.
-- 
+- A flex container is any element that has display: flex on it. A flex item is any element that lives directly inside of a flex container.
+
+### Growing and Shriking 
+
+- The flex shorthand
+- flex can be set on the flex item. 
+- Shorthand properties are CSS properties that let you set the values of multiple other CSS properties simultaneously. Using a shorthand property, you can write more concise (and often more readable) stylesheets, saving time and energy.
+
+- flex is actually shorthand for the flex-grow, flex-shrink, flex-basis.
+- flex-grow: 1, flex-shrink: 1, flex-basis : 0.
+- flex-grow : expects a single number as its value and that number is used as the flex item's growth factor.
+
+-flex-shrink : similar to flex-grow but sets the shrink factor of a flex items.
+- flex-shrink only ends up being applied if the size of all flex items is larger than their parent container. 
+- flex-shrink : 1 will shrink evenly for all the items. if you don't want you can specify as flex-shrink :0.
+
+
+- flex-basis : sets the initial size of a flex item.
+- deafult value is 0%.
+- There is a difference between the default value of flex-basis and the way the flex shorthand defines it if no flex-basis is given. The actual default value for flex-basis is auto, but when you specify flex: 1 on an element, it interprets that as flex: 1 1 0. If you want to only adjust an item’s flex-grow you can do so directly, without the shorthand. Or you can be more verbose and use the full 3 value shorthand flex: 1 1 auto, which is also equivalent to using flex: auto.
+
+- flex-auto :
+- flex-auto : it default to flex-grow: 1, flex-shrink-1, flex-basis: auto.
+
+
+### Axes :
+- use of the flex direction proplerty.
+- default direction of the flexbox is horizintally or row.
+- can be changed to vertical or column.
+- flex-direction : column;
+
+- there are 2 axes : 1. main and 2. cross axis
+- when we change the flex-direction the above axis directions are getting changed.
+- flex-direction: row - puts the main axis to horizintal (left-to-right).
+- flex-direction : column - puts the main axeis vertical (top-to-bottom).
+- default one is flex-direction:row 
+
+- flexbox has used the rule flex: 1 on all flex items, which makes the items grow or shrink equally to fill all of the available space.
+
+### Alignment :
+
+- alignment items in the flex container bith vertically and horizontally.
+- display: flex; -- align items evently in all avialable space.
+- justify-content: center; -- aligns items horizontally 
+- aligne-items: center;  -- aligns items to vertically.
+- gap : 8px;  -- adds specified space between flex items.
+
