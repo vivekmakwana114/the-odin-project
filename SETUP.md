@@ -295,9 +295,11 @@ wsl
 wsl -d Ubuntu
 ``` 
 
-- Change the directory :
+### Change the directory :
 ```
 cd ~
 ```
-
-
+### Open a file into brwoser through the command line
+```
+explorer.exe idex.html
+```
